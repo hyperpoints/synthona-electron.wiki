@@ -1,0 +1,3 @@
+Hi there! Welcome to the synthona-electron wiki! I've decided i should probably start putting some documentation together here now that the project is starting to stabilize a little bit. It's far from done of course, I believe there is a lot of work to be done still and I'd love to hear from folks who are interested in helping out, but I think it's about time I started explaining what Synthona is, how it works, and where I hope to take it in the future!
+
+It's late as I right this, but I will plan on adding to this over the next couple of months. I basically already have quite a bit of documentation from development, it's only a matter of editing the text and uploading it into this wiki.
