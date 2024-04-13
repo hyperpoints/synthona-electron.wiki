@@ -21,4 +21,6 @@ let's talk about how to set up your development environment!
 4. try to run 'npm start'! hopefully it works...if not..hmm. i might need to make a discord for questions
 5. more to come on this
 
+***
+
 **NOTE:** if you're developing you cannot have multiple versions of the app running. there should be 1 frontend and 1 backend. this includes "production" builds you can only have 1 frontend and 1 backend running at a time for best results
