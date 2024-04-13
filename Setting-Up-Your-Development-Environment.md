@@ -1,7 +1,7 @@
 let's talk about how to set up your development environment! 
 
 ## Technologies
-_background knowledge about these is assumed in this wiki_
+_basic background knowledge about these is assumed in this wiki_
 * [node.js](https://nodejs.org/en)
 * [npm (node package manager)](https://www.npmjs.com/)
 * [react.js](https://react.dev/)
