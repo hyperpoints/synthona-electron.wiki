@@ -1,6 +1,6 @@
 let's talk about how to set up your development environment! 
 
-PLEASE NOTE: if you're doing development you cannot have multiple versions of the app running. there should be 1 frontend and 1 backend. this includes "production" builds you can only have 1 frontend and 1 backend running at a time for best results
+**NOTE:** if you're developing you cannot have multiple versions of the app running. there should be 1 frontend and 1 backend. this includes "production" builds you can only have 1 frontend and 1 backend running at a time for best results
 
 ## the components 
 1. the Frontend user interface: https://github.com/synthona/synthona-electron
