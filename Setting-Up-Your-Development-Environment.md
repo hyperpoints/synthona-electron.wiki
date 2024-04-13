@@ -23,4 +23,4 @@ let's talk about how to set up your development environment!
 
 ***
 
-**NOTE:** if you're developing you cannot have multiple versions of the app running. there should be 1 frontend and 1 backend. this includes "production" builds you can only have 1 frontend and 1 backend running at a time for best results
+**NOTE:** if you're developing you cannot have multiple versions of the app running. there should be 1 frontend and 1 backend. this includes "production" builds you can only have 1 frontend and 1 backend running at a time for best results. if CLIENT_PORT and SERVER_PORT are pointing to the same value (ex. 4000 for both) that means the backend server is rendering its pre-packaged client in ./src/client/
