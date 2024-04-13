@@ -15,7 +15,7 @@ let's talk about how to set up your development environment!
 8. if everything is working you should be able to use the client to login/create an account and use the app, while also developing new features for the frontend
 
 ## Backend Development Setup 
-1. git clone the [synthona-electron](https://github.com/synthona/synthona-electron)
+1. git clone [synthona-electron](https://github.com/synthona/synthona-electron)
 2. after that you're going to want to try running 'npm install' in both the root directory and in ./src/server/
 3. you might also need to create a .env file in the synthona-electron root directory
 4. try to run 'npm start'! hopefully it works...if not..hmm. i might need to make a discord for questions
