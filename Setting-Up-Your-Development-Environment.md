@@ -1,6 +1,6 @@
 let's talk about how to set up your development environment! 
 
-## technologies
+## Technologies
 _background knowledge about these is assumed in this wiki_
 * [node.js](https://nodejs.org/en)
 * [npm (node package manager)](https://www.npmjs.com/)
@@ -10,7 +10,7 @@ _background knowledge about these is assumed in this wiki_
 * [SASS](https://sass-lang.com/)/[LESS](https://lesscss.org/) CSS pre-processor
 * git and github
 
-## the components 
+## Components 
 1. the Frontend user interface: https://github.com/synthona/synthona-electron
 2. the Backend api and electron elements: https://github.com/synthona/synthona-react-client
 
