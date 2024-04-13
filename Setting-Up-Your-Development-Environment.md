@@ -11,7 +11,7 @@ let's talk about how to set up your development environment!
 4. in synthona (either synthona-electron or a pre-built version of the app) click advanced > show config
 5. open that config.json file in your text editor (vscode for example) and change the CLIENT_PORT value to point to whatever synthona-react-client is running on. by default I believe it's port 3077
 6. save and close that file, then restart the backend
-7. run npm start
+7. run npm start in synthona-react-client root directory
 8. if everything is working you should be able to use the client to login/create an account and use the app, while also developing new features for the frontend
 
 ## Backend Development Setup 
