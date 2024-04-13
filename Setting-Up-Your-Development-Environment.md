@@ -14,7 +14,7 @@ let's talk about how to set up your development environment!
 ## Frontend Development Setup 
 1. git clone [synthona-react-client](https://github.com/synthona/synthona-react-client)
 2. run `npm install`
-3. follow steps to set up the backend if you haven't already. the frontend won't work without synthona-electron running since synthona-electron contains the api and also a renderer for the frontend
+3. follow steps to set up the backend if you haven't already. the frontend won't work without synthona-electron running since synthona-electron contains the apis
 4. in synthona (either synthona-electron or a pre-built version of the app) click advanced > show config
 5. open that config.json file in your text editor (vscode for example) and change the CLIENT_PORT value to point to whatever your synthona-react-client is going to be running on. by default I believe it's port 3077
 6. save and close that file, then restart the backend
