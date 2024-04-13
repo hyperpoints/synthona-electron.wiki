@@ -1,5 +1,24 @@
-let's talk about how to set up your development environment!
-1. start by cloning down the [github repo](https://github.com/synthona/synthona-electron)
+let's talk about how to set up your development environment! 
+
+PLEASE NOTE: if you're doing development you cannot have multiple versions of the app running. there should be 1 frontend and 1 backend. this includes "production" builds you can only have 1 frontend and 1 backend running at a time for best results
+
+## the components 
+1. the Frontend user interface: https://github.com/synthona/synthona-electron
+2. the Backend api and electron elements: https://github.com/synthona/synthona-react-client
+
+## Frontend Development Setup 
+1. clone the [synthona-react-client github repo](https://github.com/synthona/synthona-react-client)
+2. run npm install
+3. follow steps to set up the backend (the frontend won't work without synthona-electron running since synthona-electron contains the api)
+4. in synthona (either synthona-electron or a pre-built version of the app) click advanced > show config
+5. open that config.json file in your text editor (vscode for example) and change the CLIENT_PORT value to point to whatever synthona-react-client is running on. by default I believe it's port 3077
+6. save and close that file
+7. run npm start
+8. if everything is working you should be able to use the client to login/create an account and use the app, while also developing new features for the frontend
+
+## Backend Development Setup 
+1. clone the [synthona-electron github repo](https://github.com/synthona/synthona-electron)
 2. after that you're going to want to try running 'npm install' in both the root directory and in ./src/server/
 3. you might also need to create a .env file in the synthona-electron root directory
 4. try to run 'npm start'! hopefully it works...if not..hmm. i might need to make a discord for questions
+5. more to come on this
