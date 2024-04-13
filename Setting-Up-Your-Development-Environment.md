@@ -1,9 +1,14 @@
 let's talk about how to set up your development environment! 
 
 ## technologies
+background knowledge about these is assumed in these guides
 1. node.js
-2. react.js
-3. electron.js
+2. npm (node package manager)
+3. react.js
+4. electron.js
+5. HTML, CSS, Javascript
+6. SASS/LESS CSS pre-processor
+7. git and github
 
 ## the components 
 1. the Frontend user interface: https://github.com/synthona/synthona-electron
