@@ -4,6 +4,13 @@ let's talk about how to set up your development environment!
 1. the Frontend user interface: https://github.com/synthona/synthona-electron
 2. the Backend api and electron elements: https://github.com/synthona/synthona-react-client
 
+## Backend Development Setup 
+1. git clone [synthona-electron](https://github.com/synthona/synthona-electron)
+2. after that you're going to want to try running `npm install` in both the root directory and in `./src/server/`
+3. you might also need to create a .env file in the synthona-electron root directory
+4. try to run `npm start`! hopefully it works...if not..hmm. i might need to make a discord for questions
+5. more to come on this
+
 ## Frontend Development Setup 
 1. git clone [synthona-react-client](https://github.com/synthona/synthona-react-client)
 2. run `npm install`
@@ -13,13 +20,6 @@ let's talk about how to set up your development environment!
 6. save and close that file, then restart the backend
 7. run `npm start` in synthona-react-client root directory
 8. if everything is working your synthona-electron or other backend instance should now be rendering the development synthona-react-client as its UI. you can test this by making some changes to some text/copy somewhere and refreshing the page in synthona-electron to see it reflected. it's also possible to develop for the client in the web browser though this is not recommended for most use cases
-
-## Backend Development Setup 
-1. git clone [synthona-electron](https://github.com/synthona/synthona-electron)
-2. after that you're going to want to try running `npm install` in both the root directory and in `./src/server/`
-3. you might also need to create a .env file in the synthona-electron root directory
-4. try to run `npm start`! hopefully it works...if not..hmm. i might need to make a discord for questions
-5. more to come on this
 
 ***
 
