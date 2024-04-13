@@ -9,7 +9,7 @@ let's talk about how to set up your development environment!
 2. run `npm install`
 3. follow steps to set up the backend (the frontend won't work without synthona-electron running since synthona-electron contains the api)
 4. in synthona (either synthona-electron or a pre-built version of the app) click advanced > show config
-5. open that config.json file in your text editor (vscode for example) and change the CLIENT_PORT value to point to whatever your synthona-react-client is running on. by default I believe it's port 3077
+5. open that config.json file in your text editor (vscode for example) and change the CLIENT_PORT value to point to whatever your synthona-react-client is going to be running on. by default I believe it's port 3077
 6. save and close that file, then restart the backend
 7. run `npm start` in synthona-react-client root directory
 8. if everything is working your synthona-electron or other backend instance should now be rendering the development client as its UI. you can test this by making some changes to some text/copy somewhere and refreshing the page in synthona-electron to see it reflected
