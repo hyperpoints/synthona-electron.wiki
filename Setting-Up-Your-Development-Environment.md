@@ -1,7 +1,7 @@
 let's talk about how to set up your development environment! 
 
 ## technologies
-background knowledge about these is assumed in these guides
+_background knowledge about these is assumed in this wiki_
 1. node.js
 2. npm (node package manager)
 3. react.js
