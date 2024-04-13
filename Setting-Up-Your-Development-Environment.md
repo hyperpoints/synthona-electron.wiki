@@ -1,5 +1,10 @@
 let's talk about how to set up your development environment! 
 
+## technologies
+1. node.js
+2. react.js
+3. electron.js
+
 ## the components 
 1. the Frontend user interface: https://github.com/synthona/synthona-electron
 2. the Backend api and electron elements: https://github.com/synthona/synthona-react-client
