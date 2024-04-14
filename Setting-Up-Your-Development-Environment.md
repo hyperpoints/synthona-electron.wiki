@@ -11,8 +11,8 @@ _basic working knowledge about these technologies is assumed in this wiki_
 * git and github
 
 ## Components 
-1. the Frontend user interface: https://github.com/synthona/synthona-electron
-2. the Backend api and electron elements: https://github.com/synthona/synthona-react-client
+1. the Frontend user interface: https://github.com/synthona/synthona-react-client
+2. the Backend api and electron elements: https://github.com/synthona/synthona-electron
 
 ## Backend Development Setup 
 1. git clone [synthona-electron](https://github.com/synthona/synthona-electron)
