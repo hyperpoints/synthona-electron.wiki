@@ -2,5 +2,5 @@ Hi there! Welcome to the synthona-electron wiki! My intention is to start taking
 
 This will be an ongoing adventure, bon voyage to all of us!
 
-[you can start here if you want
+[setting up your development environment
 ](https://github.com/synthona/synthona-electron/wiki/Setting-Up-Your-Development-Environment)
