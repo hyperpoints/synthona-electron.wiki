@@ -1,1 +1,1 @@
-[EMAIL](mailto:synthona@gmail.com) | [PATREON](https://www.patreon.com/synthona) | [GITHUB](https://github.com/synthona) | [ARCHIVES](https://github.com/synthona/synthona-electron/releases) | [DOCS](https://github.com/synthona/synthona-help/blob/main/README.md)
+[EMAIL](mailto:synthona@gmail.com) | [PATREON](https://www.patreon.com/synthona) | [GITHUB](https://github.com/synthona) | [ARCHIVES](https://github.com/synthona/synthona-electron/releases) | [wiki home](https://github.com/synthona/synthona-electron/wiki)
